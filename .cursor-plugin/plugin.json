@@ -1,0 +1,33 @@
+{
+  "name": "mcp-court-docket-monitor",
+  "displayName": "Court Docket Monitor",
+  "version": "1.0.0",
+  "description": "MCP server for Court Docket Monitor. US federal court dockets by party name or docket number on your own CourtListener token. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com"
+  },
+  "homepage": "https://mambabuilt.com",
+  "repository": "https://github.com/mambalabsdev/mcp-court-docket-monitor",
+  "license": "MIT",
+  "category": "productivity",
+  "tags": [
+    "courtlistener",
+    "court dockets",
+    "pacer",
+    "federal lawsuits",
+    "litigation monitor",
+    "recap"
+  ],
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "courtlistener",
+    "court dockets",
+    "pacer",
+    "federal lawsuits",
+    "litigation monitor",
+    "recap"
+  ],
+  "mcpServers": ".mcp.json"
+}
