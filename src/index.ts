@@ -214,7 +214,7 @@ server.registerTool(
       "Give company or person names (or docket numbers) and your own free CourtListener API token. Returns one row per US federal court docket from the RECAP Archive where the name is a party: case name, docket number, court, date filed, status, nature of suit, cause, judge, parties, attorneys, and firms. Filter by court ID and filing date. Pay per event on Apify: 0.003 USD per docket row.",
     annotations: {
       title: "Find federal court dockets by party on your own CourtListener token",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,

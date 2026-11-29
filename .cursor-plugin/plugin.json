@@ -1,7 +1,7 @@
 {
   "name": "mcp-court-docket-monitor",
   "displayName": "Court Docket Monitor",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "MCP server for Court Docket Monitor. US federal court dockets by party name or docket number on your own CourtListener token. Runs on Apify. Clay-ready output.",
   "author": {
     "name": "Mamba Labs",
