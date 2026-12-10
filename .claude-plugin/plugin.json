@@ -1,0 +1,48 @@
+{
+  "name": "mamba-court-docket-monitor",
+  "displayName": "Court Docket Monitor",
+  "version": "1.0.3",
+  "description": "MCP server for Court Docket Monitor. US federal court dockets by party name or docket number on your own CourtListener token. Runs on Apify. Clay-ready output.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/court-docket-monitor",
+  "repository": "https://github.com/mambalabsdev/mcp-court-docket-monitor",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "courtlistener",
+    "court dockets",
+    "pacer",
+    "federal lawsuits",
+    "litigation monitor",
+    "recap"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/court-docket-monitor",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-court-docket-monitor/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-court-docket-monitor": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-court-docket-monitor@1.0.3"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
