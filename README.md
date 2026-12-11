@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs Court Docket Monitor actor on Apify. Federal la
 
 ## What it does
 
-Give company or person names, or docket numbers, and your own free CourtListener API token. The actor searches the CourtListener RECAP Archive of US federal dockets with the official API and returns one row per docket: case name, docket number, court, date filed, open or terminated, nature of suit, cause, judge, parties, attorneys, and firms. Filter by court and filing date. Requests go 12.5 s apart to stay inside CourtListener's default token limits.
+Give company or person names, or docket numbers, and your own free CourtListener API token. The actor searches the CourtListener RECAP Archive of US federal dockets with the official API and returns one row per docket: case name, docket number, court, date filed, open or terminated, nature of suit, cause, judge, parties, attorneys, and firms. Each party search row also carries `matched_party_role`: `plaintiff_side` or `defendant_side`, read from the case name. Filter by court and filing date. Requests go 12.5 s apart to stay inside CourtListener's default token limits.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 

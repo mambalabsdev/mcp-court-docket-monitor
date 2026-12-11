@@ -211,7 +211,7 @@ server.registerTool(
   {
     title: "Find federal court dockets by party on your own CourtListener token",
     description:
-      "Give company or person names (or docket numbers) and your own free CourtListener API token. Returns one row per US federal court docket from the RECAP Archive where the name is a party: case name, docket number, court, date filed, status, nature of suit, cause, judge, parties, attorneys, and firms. Filter by court ID and filing date. Pay per event on Apify: 0.003 USD per docket row.",
+      "Give company or person names (or docket numbers) and your own free CourtListener API token. Returns one row per US federal court docket from the RECAP Archive where the name is a party: case name, docket number, court, date filed, status, nature of suit, cause, judge, parties, attorneys, and firms, plus matched_party_role (plaintiff_side or defendant_side for the party you searched, read from the case name). Filter by court ID and filing date. Pay per event on Apify: 0.003 USD per docket row.",
     annotations: {
       title: "Find federal court dockets by party on your own CourtListener token",
       readOnlyHint: false,
